@@ -1,9 +1,9 @@
 [project]
-name = "mcp-sqlite"
+name = "iflow-mcp_panasenco-mcp-sqlite"
 version = "0.3.2"
 description = "MCP server for SQLite files. Supports Datasette-compatible metadata!"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.21.0",
     "anyio>=4.9.0",
